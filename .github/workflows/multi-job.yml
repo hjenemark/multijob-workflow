@@ -69,5 +69,5 @@ jobs:
         run: |
           echo "Cross compiling for all platforms"
           GOOS=linux GOARCH=amd64 go build -o main-linux main.go
-          GOOS=windos GOARCH=amd64 go build -o main-windows.exe main.go
+          GOOS=windows GOARCH=amd64 go build -o main-windows.exe main.go
           GOOS=darwin GOARCH=amd64 go build -o main-macos-intel main.go
